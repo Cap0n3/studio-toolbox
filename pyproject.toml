@@ -1,0 +1,33 @@
+[project]
+name = "studio-toolbox"
+version = "0.1.0"
+description = "A macOS desktop frontend for converting audio files and extracting audio from online videos."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "PySide6-Essentials>=6.7",
+]
+
+[project.scripts]
+studio-toolbox = "studio_toolbox.__main__:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-qt>=4.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/studio_toolbox"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib --strict-markers -m 'not integration'"
+markers = [
+    "integration: runs the real ffmpeg/ffprobe/yt-dlp binaries (offline); select with -m integration",
+]
+qt_api = "pyside6"

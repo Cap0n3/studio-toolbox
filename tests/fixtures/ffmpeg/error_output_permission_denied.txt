@@ -1,0 +1,3 @@
+[out#0/mp3 @ 0x907024180] Error opening output /music/ro/.o.1a2b3c4d.partial.mp3: Permission denied
+Error opening output file /music/ro/.o.1a2b3c4d.partial.mp3.
+Error opening output files: Permission denied

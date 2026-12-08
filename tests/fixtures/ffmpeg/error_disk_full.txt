@@ -1,0 +1,7 @@
+[aost#0:0/pcm_s24le @ 0xb55030000] Error submitting a packet to the muxer: No space left on device
+    Last message repeated 1 times
+[out#0/wav @ 0xb54c203c0] Error muxing a packet
+[out#0/wav @ 0xb54c203c0] Task finished with error: No space left on device
+[out#0/wav @ 0xb54c203c0] Terminating thread with error: No space left on device
+[out#0/wav @ 0xb54c203c0] Error writing trailer: No space left on device
+[out#0/wav @ 0xb54c203c0] Error closing file: No space left on device

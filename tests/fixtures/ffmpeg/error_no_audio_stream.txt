@@ -1,0 +1,5 @@
+Stream map '' matches no streams.
+To ignore this, add a trailing '?' to the map.
+Failed to set value '0:a:0' for option 'map': Invalid argument
+Error parsing options for output file /music/.x.1a2b3c4d.partial.mp3.
+Error opening output files: Invalid argument

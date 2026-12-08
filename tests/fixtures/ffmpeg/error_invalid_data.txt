@@ -1,0 +1,3 @@
+[in#0 @ 0x903018000] Error opening input: Invalid data found when processing input
+Error opening input file /music/bad.wav.
+Error opening input files: Invalid data found when processing input

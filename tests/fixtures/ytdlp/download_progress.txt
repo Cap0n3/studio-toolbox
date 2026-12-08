@@ -1,0 +1,4 @@
+[info] aqz-KE-bpKQ: Downloading 1 format(s): 251
+[download] Destination: /tmp/work/source.webm
+STB {"status": "downloading", "downloaded_bytes": 1024, "total_bytes": 10206682}
+STB {"status": "finished", "downloaded_bytes": 10206682, "total_bytes": 10206682}
